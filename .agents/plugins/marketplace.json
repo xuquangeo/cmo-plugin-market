@@ -1,0 +1,20 @@
+{
+  "name": "cmo-plugin-market",
+  "interface": {
+    "displayName": "OpenCMO CMO 插件市场"
+  },
+  "plugins": [
+    {
+      "name": "huchao-cmo",
+      "source": {
+        "source": "local",
+        "path": "./plugins/huchao-cmo"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Strategy"
+    }
+  ]
+}

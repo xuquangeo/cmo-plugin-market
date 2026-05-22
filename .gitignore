@@ -1,0 +1,14 @@
+.DS_Store
+.env
+.env.*
+node_modules/
+__pycache__/
+*.pyc
+*.log
+*.tmp
+dist/
+build/
+secrets/
+private/
+customer-data/
+

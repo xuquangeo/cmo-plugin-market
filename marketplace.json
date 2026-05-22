@@ -1,0 +1,8 @@
+{
+  "name": "cmo-plugin-market",
+  "displayName": "OpenCMO CMO 插件市场",
+  "description": "面向 AI 原生 CMO 系统的 Codex 插件市场。首批仅发布胡超 CMO 插件，后续再逐步扩展 CMO 驾驶舱、AI智能预警、决策事项和 AI员工协同插件。",
+  "plugins": [
+    "huchao-cmo"
+  ]
+}

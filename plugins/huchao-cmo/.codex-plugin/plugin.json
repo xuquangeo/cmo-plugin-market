@@ -1,0 +1,27 @@
+{
+  "name": "huchao-cmo",
+  "version": "0.1.0",
+  "description": "胡超 CMO 插件：CMO 八步、品牌定位、AI 原生 CMO 系统设计、AI PR、AICRM 与成交型 GEO。",
+  "author": {
+    "name": "OpenCMO"
+  },
+  "license": "Proprietary",
+  "keywords": ["cmo", "marketing", "positioning", "ai-pr", "aicrm", "geo", "ai-native-cmo"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "胡超 CMO",
+    "shortDescription": "CMO 八步 + AI 原生 CMO 系统设计",
+    "longDescription": "以胡超 CMO 八步为底盘，帮助企业判断目标客户、定位品牌、营销组合、指标追踪、组织考核、黑客增长，并把 CMO 业务逻辑设计成 AI 原生经营系统。",
+    "developerName": "OpenCMO",
+    "category": "Strategy",
+    "capabilities": ["Interactive", "Reasoning", "Write"],
+    "defaultPrompt": [
+      "用胡超 CMO 视角审计这个品牌定位。",
+      "帮我设计一个 AI 原生 CMO 驾驶舱。",
+      "把客户原话转成成交型 GEO 内容资产。",
+      "判断这个企业到底只服务谁。"
+    ],
+    "brandColor": "#B8892F"
+  }
+}
+
